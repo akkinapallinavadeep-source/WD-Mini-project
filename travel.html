@@ -1,0 +1,244 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>TravelVista - Travel and Tourism</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f7fc;
+        }
+
+        header {
+            background-color: #123c69;
+            color: white;
+            padding: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 10px;
+            font-size: 16px;
+        }
+
+        nav a:hover {
+            color: orange;
+        }
+
+        section {
+            display: none;
+            text-align: center;
+            padding: 70px 20px;
+            min-height: 75vh;
+        }
+
+        section:target {
+            display: block;
+        }
+
+        #home {
+            display: block;
+            background: linear-gradient(to right, #2193b0, #6dd5ed);
+            color: white;
+            padding: 120px 20px;
+        }
+
+        section:target ~ #home {
+            display: none;
+        }
+
+        h1 {
+            margin-bottom: 20px;
+        }
+
+        #home h1 {
+            font-size: 40px;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: orange;
+            color: white;
+            text-decoration: none;
+            padding: 12px 25px;
+            margin-top: 20px;
+            border-radius: 5px;
+        }
+
+        .card {
+            display: inline-block;
+            background-color: white;
+            width: 230px;
+            padding: 30px;
+            margin: 15px;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px gray;
+        }
+
+        .card h2 {
+            color: #2193b0;
+            margin-bottom: 15px;
+        }
+
+        .card p {
+            margin: 8px 0;
+        }
+
+        footer {
+            background-color: #123c69;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        @media (max-width: 768px) {
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav {
+                text-align: center;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 7px;
+            }
+
+            #home h1 {
+                font-size: 30px;
+            }
+
+            .card {
+                width: 90%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h2>TravelVista</h2>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#destinations">Destinations</a>
+        <a href="#tours">Tours</a>
+        <a href="#flights">Flights</a>
+        <a href="#hotels">Hotels</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<!-- HOME PAGE -->
+<section id="home">
+    <h1>Explore The World</h1>
+    <p>Travel More, Explore More, Enjoy More!</p>
+    <a href="#destinations" class="btn">Explore Now</a>
+</section>
+
+<!-- DESTINATIONS PAGE -->
+<section id="destinations">
+    <h1>Popular Destinations</h1>
+
+    <div class="card">
+        <h2>Goa</h2>
+        <p>Enjoy beautiful beaches.</p>
+    </div>
+
+    <div class="card">
+        <h2>Manali</h2>
+        <p>Enjoy mountains and snowfall.</p>
+    </div>
+
+    <div class="card">
+        <h2>Kerala</h2>
+        <p>Explore nature and backwaters.</p>
+    </div>
+</section>
+
+<!-- TOURS PAGE -->
+<section id="tours">
+    <h1>Our Tour Packages</h1>
+
+    <div class="card">
+        <h2>Family Tour</h2>
+        <p>Enjoy a happy family trip.</p>
+        <p>Price: ₹10,000</p>
+    </div>
+
+    <div class="card">
+        <h2>Adventure Tour</h2>
+        <p>Enjoy exciting adventures.</p>
+        <p>Price: ₹15,000</p>
+    </div>
+
+    <div class="card">
+        <h2>Holiday Tour</h2>
+        <p>Enjoy your holidays.</p>
+        <p>Price: ₹12,000</p>
+    </div>
+</section>
+
+<!-- FLIGHTS PAGE -->
+<section id="flights">
+    <h1>Flight Services</h1>
+
+    <div class="card">
+        <h2>Domestic Flights</h2>
+        <p>Travel within India.</p>
+    </div>
+
+    <div class="card">
+        <h2>International Flights</h2>
+        <p>Travel around the world.</p>
+    </div>
+</section>
+
+<!-- HOTELS PAGE -->
+<section id="hotels">
+    <h1>Hotel Booking</h1>
+
+    <div class="card">
+        <h2>Luxury Hotels</h2>
+        <p>Enjoy comfortable luxury stays.</p>
+    </div>
+
+    <div class="card">
+        <h2>Budget Hotels</h2>
+        <p>Affordable rooms for everyone.</p>
+    </div>
+</section>
+
+<!-- CONTACT PAGE -->
+<section id="contact">
+    <h1>Contact Us</h1>
+
+    <div class="card">
+        <h2>Get In Touch</h2>
+        <p>Email: travelvista@gmail.com</p>
+        <p>Phone: 9876543210</p>
+        <p>Location: Vijayawada</p>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 TravelVista. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
